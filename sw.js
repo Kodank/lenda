@@ -1,5 +1,5 @@
 /* Lenda minimal service worker — cache app shell for offline-ish LAN/localhost use */
-const TAG = "qa-pack-1";
+const TAG = "season-2027";
 const CACHE = "lenda-shell-v52-" + TAG;
 /* Mesmas URLs que o index.html pede (com ?v=), senão o modo offline não acha nada no cache. */
 const SHELL = [

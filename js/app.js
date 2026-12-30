@@ -46,7 +46,7 @@
 (function registerSw() {
   if (!("serviceWorker" in navigator)) return;
   window.addEventListener("load", function () {
-    navigator.serviceWorker.register("./sw.js?v=qa-pack-1").then(function (reg) {
+    navigator.serviceWorker.register("./sw.js?v=season-2027").then(function (reg) {
       try { reg.update(); } catch (e) {}
     }).catch(function () {});
   });

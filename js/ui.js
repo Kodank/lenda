@@ -551,6 +551,26 @@ function foldSearch(s) {
     .replace(/[\u0300-\u036f]/g, "");
 }
 
+/* Nomes alternativos (inglês/oficial) para a busca do modo DEV. */
+var CLUB_SEARCH_ALIASES = {
+  fer: ["ferroviaria araraquara", "associacao ferroviaria de esportes"],
+  idl: ["inter limeira", "internacional de limeira", "associacao atletica internacional"],
+  mgfc: ["maringa fc", "maringa futebol clube"],
+  scr: ["santa cruz fc", "santa cruz futebol clube"],
+  ifkn: ["ifk norrkoping", "norrkoping"],
+  fbg: ["falkenbergs ff", "falkenbergs"],
+  sgd: ["stromsgodset if", "stromsgodset", "godset"],
+  fkh: ["fk haugesund"],
+  ssb: ["suwon samsung bluewings", "bluewings"],
+  swfc: ["suwon fc"],
+  gcz: ["godoy cruz antonio tomba", "tomba"],
+  mad: ["deportivo madryn", "madryn", "csyd madryn"],
+  rct: ["real cartagena"],
+  qui: ["deportes quindio", "quindio"],
+  stan: ["deportivo santani", "santani"],
+  ndo: ["9 de octubre fc", "nueve de octubre", "9 de octubre futbol club"]
+};
+
 function devClubSearchHay(c) {
   if (!c) return "";
   var nat = c.nation && typeof nationOf === "function" ? nationOf(c.nation) : null;
@@ -561,6 +581,7 @@ function devClubSearchHay(c) {
     c.short || "",
     c.displayShort || "",
     c.city || "",
+    (typeof CLUB_SEARCH_ALIASES !== "undefined" && CLUB_SEARCH_ALIASES[c.id]) ? CLUB_SEARCH_ALIASES[c.id].join(" ") : "",
     nat ? nat.name : (c.nation || ""),
     nat ? nat.adj || "" : "",
     nat ? nat.id : (c.nation || "")

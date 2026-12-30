@@ -23,7 +23,7 @@ NATIONS = NATIONS.concat([
   { id: "ae", name: "Emirados Árabes", adj: "Emiratense", conf: "afc", ntCut: -6, flag: "img/flags/ae.png" }
 ]);
 
-/* LEAGUE_SEASON placements: Brasileirão 2026 + EUR 2026/27 — see LEAGUE_SEASON in world.js */
+/* LEAGUE_SEASON placements: Brasileirão 2027 + ligas de ano civil 2027; EUR/árabes seguem 2026/27 — see LEAGUE_SEASON in world.js */
 LEAGUES = LEAGUES.concat([
   { id: "bel", name: "Pro League", nation: "be", tier: 1, level: 3.6, continental: "ucl", size: 18, trophy: "proleague", logo: "img/leagues/bel.png", color: "#FFD700" },
   { id: "tur", name: "Süper Lig", nation: "tr", tier: 1, level: 3.7, continental: "ucl", size: 18, trophy: "superlig", logo: "img/leagues/tur.png", color: "#E30A17" },
@@ -35,7 +35,7 @@ LEAGUES = LEAGUES.concat([
   { id: "slg", name: "Superliga Grega", nation: "gr", tier: 1, level: 3.2, continental: "ucl", size: 14, trophy: "slgreece", logo: "img/leagues/slg.png", color: "#0D5EAF" },
   { id: "rpl", name: "Premier League Russa", nation: "ru", tier: 1, level: 3.5, continental: "ucl", size: 16, trophy: "rpl", logo: "img/leagues/rpl.png", color: "#E4181C" },
   { id: "bot", name: "Botola Pro", nation: "ma", tier: 1, level: 2.6, continental: "caf", size: 16, trophy: "botola", logo: "img/leagues/bot.png", color: "#C1272D" },
-  { id: "kle", name: "K League 1", nation: "kr", tier: 1, level: 3.1, continental: "acl", size: 12, trophy: "kleague", logo: "img/leagues/kle.png", color: "#E8342A" },
+  { id: "kle", name: "K League 1", nation: "kr", tier: 1, level: 3.1, continental: "acl", size: 14, trophy: "kleague", logo: "img/leagues/kle.png", color: "#E8342A" },
   { id: "cpl", name: "Premier League Canadense", nation: "ca", tier: 1, level: 2.7, continental: "concacaf", size: 8, trophy: "cpl", logo: "img/leagues/cpl.png", color: "#E4002B" },
   { id: "dsl", name: "Superliga Dinamarquesa", nation: "dk", tier: 1, level: 3.6, continental: "ucl", size: 12, trophy: "dsliga", logo: "img/leagues/dsl.png", color: "#C60C30" },
   { id: "all", name: "Allsvenskan", nation: "se", tier: 1, level: 3.4, continental: "ucl", size: 16, trophy: "allsvenskan", logo: "img/leagues/all.png", color: "#006AA7" },
@@ -228,21 +228,21 @@ CLUBS = CLUBS.concat([
   _xc("mir", "Mirassol", "Mirassol", "br", "bra", 3.2, "#FFD100", "#0066B3"),
   _xc("vit", "Vitória", "Salvador", "br", "bra", 3.3, "#E31837", "#000000"),
   _xc("ctb", "Coritiba", "Curitiba", "br", "bra", 3.3, "#007A33", "#FFFFFF"),
-  _xc("chp", "Chapecoense", "Chapecó", "br", "bra", 3.1, "#007A33", "#FFFFFF"),
-  _xc("rem", "Remo", "Belém", "br", "bra", 3.0, "#0033A0", "#FFFFFF"),
+  _xc("chp", "Chapecoense", "Chapecó", "br", "brb", 3.1, "#007A33", "#FFFFFF"),
+  _xc("rem", "Remo", "Belém", "br", "brb", 3.0, "#0033A0", "#FFFFFF"),
 
   /* --- synced Brasileirão Série B 2026 --- */
-  _xc("jve", "Juventude", "Caxias do Sul", "br", "brb", 2.9, "#007A33", "#FFFFFF"),
-  _xc("lon", "Londrina", "Londrina", "br", "brb", 2.5, "#0033A0", "#FFFFFF"),
+  _xc("jve", "Juventude", "Caxias do Sul", "br", "bra", 2.9, "#007A33", "#FFFFFF"),
+  _xc("lon", "Londrina", "Londrina", "br", "brc", 2.5, "#0033A0", "#FFFFFF"),
   _xc("sbe", "São Bernardo", "São Bernardo", "br", "brb", 2.5, "#FFD100", "#000000"),
   _xc("cri", "Criciúma", "Criciúma", "br", "brb", 2.7, "#FFD100", "#000000"),
-  _xc("nov", "Novorizontino", "Novo Horizonte", "br", "brb", 2.6, "#FFD100", "#000000"),
+  _xc("nov", "Novorizontino", "Novo Horizonte", "br", "bra", 2.6, "#FFD100", "#000000"),
   _xc("crb", "CRB", "Maceió", "br", "brb", 2.6, "#E31837", "#FFFFFF"),
   _xc("cui", "Cuiabá", "Cuiabá", "br", "brb", 2.7, "#007A33", "#FFD100"),
   _xc("ago", "Atlético-GO", "Goiânia", "br", "brb", 2.7, "#E31837", "#000000"),
   _xc("ope", "Operário-PR", "Ponta Grossa", "br", "brb", 2.5, "#000000", "#FFFFFF"),
-  _xc("vna", "Vila Nova", "Goiânia", "br", "brb", 2.5, "#E31837", "#FFFFFF"),
-  _xc("amg", "América-MG", "Belo Horizonte", "br", "brb", 2.8, "#007A33", "#000000"),
+  _xc("vna", "Vila Nova", "Goiânia", "br", "bra", 2.5, "#E31837", "#FFFFFF"),
+  _xc("amg", "América-MG", "Belo Horizonte", "br", "brc", 2.8, "#007A33", "#000000"),
   _xc("athm", "Athletic-MG", "São João del-Rei", "br", "brb", 2.4, "#000000", "#FFFFFF"),
   _xc("bsp", "Botafogo-SP", "Ribeirão Preto", "br", "brb", 2.5, "#E31837", "#000000"),
 
@@ -559,4 +559,32 @@ CLUBS = CLUBS.concat([
   _xc("shad", "Shabab Al-Ahli", "Dubai", "ae", "uae", 3.4, "#C8102E", "#FFFFFF"),
   _xc("sharj", "Sharjah", "Sharjah", "ae", "uae", 3.3, "#C8102E", "#FFFFFF"),
   _xc("untd", "United", "Dubai", "ae", "uae", 2.8, "#111111", "#FFFFFF"),
+]);
+
+/* --- pack 2027: acessos confirmados das ligas de ano civil para 2027 (escudos conferidos nos sites oficiais) --- */
+CLUBS = CLUBS.concat([
+  /* Série B 2027: promovidos da Série C 2026 */
+  _xc("fer", "Ferroviária", "Araraquara", "br", "brb", 2.5, "#6E1E2D", "#FFFFFF"),
+  _xc("idl", "Inter de Limeira", "Limeira", "br", "brb", 2.4, "#111111", "#FFFFFF"),
+  _xc("mgfc", "Maringá", "Maringá", "br", "brb", 2.5, "#111111", "#FFFFFF"),
+  _xc("scr", "Santa Cruz", "Recife", "br", "brb", 2.6, "#E31837", "#111111"),
+  /* Allsvenskan 2027: promovidos da Superettan 2026 */
+  _xc("ifkn", "Norrköping", "Norrköping", "se", "all", 3.0, "#0057B8", "#FFFFFF"),
+  _xc("fbg", "Falkenberg", "Falkenberg", "se", "all", 2.7, "#FFD100", "#0057B8"),
+  /* Eliteserien 2027: promovidos da OBOS-ligaen 2026 */
+  _xc("sgd", "Strømsgodset", "Drammen", "no", "eli", 3.0, "#0033A0", "#FFFFFF"),
+  _xc("fkh", "Haugesund", "Haugesund", "no", "eli", 2.8, "#1E6FD9", "#FFFFFF"),
+  /* K League 1 2027 (14 clubes): promovidos da K League 2 2026 */
+  _xc("ssb", "Suwon Bluewings", "Suwon", "kr", "kle", 3.0, "#0033A0", "#E31837"),
+  _xc("swfc", "Suwon FC", "Suwon", "kr", "kle", 2.8, "#E31837", "#0033A0"),
+  /* Liga Profesional 2027: promovidos da Primera Nacional 2026 */
+  _xc("gcz", "Godoy Cruz", "Mendoza", "ar", "arg", 3.2, "#1E5AA8", "#FFFFFF"),
+  _xc("mad", "Deportivo Madryn", "Puerto Madryn", "ar", "arg", 2.7, "#111111", "#FFD100"),
+  /* Liga BetPlay 2027: promovidos do Torneo BetPlay 2026 */
+  _xc("rct", "Real Cartagena", "Cartagena", "co", "col", 2.7, "#FFD100", "#007A33"),
+  _xc("qui", "Deportes Quindío", "Armênia", "co", "col", 2.7, "#007A33", "#FFD100"),
+  /* Primera División do Paraguai 2027: promovido da Intermedia 2026 */
+  _xc("stan", "Deportivo Santaní", "San Estanislao", "py", "par", 2.4, "#111111", "#FFFFFF"),
+  /* LigaPro Serie A 2027: promovido da Serie B 2026 */
+  _xc("ndo", "9 de Octubre", "La Troncal", "ec", "ecu", 2.4, "#00A0B0", "#111111"),
 ]);

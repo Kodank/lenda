@@ -129,8 +129,8 @@ var NATIONS = [
     "flag": "img/flags/sn.png"
   }
 ];
-/* Club league placements synced to real-world seasons (see also more_clubs.js). */
-var LEAGUE_SEASON = "2026"; // Brasileirão 2026 + EUR 2026/27
+/* Club league placements synced to real-world seasons (see also more_clubs.js). pack 2027: ligas de ano civil atualizadas para 2027. */
+var LEAGUE_SEASON = "2027"; // Brasileirão 2027 + ligas de ano civil 2027; EUR/árabes seguem 2026/27
 var LEAGUES = [
   {
     "id": "bra",
@@ -343,7 +343,7 @@ var LEAGUES = [
     "tier": 3,
     "level": 1.8,
     "continental": null,
-    "size": 20,
+    "size": 24,
     "trophy": "serie_c",
     "logo": "img/leagues/brb.png",
     "color": "#5B8C5A"
@@ -517,7 +517,7 @@ var CLUBS = [
     "name": "Internacional",
     "city": "Porto Alegre",
     "nation": "br",
-    "leagueId": "bra",
+    "leagueId": "brb",
     "level": 4.0,
     "colors": [
       "#C8102E",
@@ -568,7 +568,7 @@ var CLUBS = [
     "name": "Botafogo",
     "city": "Rio de Janeiro",
     "nation": "br",
-    "leagueId": "bra",
+    "leagueId": "brb",
     "level": 3.9,
     "colors": [
       "#000000",
@@ -636,7 +636,7 @@ var CLUBS = [
     "name": "Fortaleza",
     "city": "Fortaleza",
     "nation": "br",
-    "leagueId": "brb",
+    "leagueId": "bra",
     "level": 3.0,
     "colors": [
       "#E31837",
@@ -755,7 +755,7 @@ var CLUBS = [
     "name": "Ponte Preta",
     "city": "Campinas",
     "nation": "br",
-    "leagueId": "brb",
+    "leagueId": "brc",
     "level": 2.5,
     "colors": [
       "#000000",
@@ -772,7 +772,7 @@ var CLUBS = [
     "name": "Avaí",
     "city": "Florianópolis",
     "nation": "br",
-    "leagueId": "brb",
+    "leagueId": "brc",
     "level": 2.5,
     "colors": [
       "#0062A8",
